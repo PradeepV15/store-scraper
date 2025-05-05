@@ -77,7 +77,7 @@ async function getStores(zipcode) {
 }
 async function main() {
   await Promise.all(existing.map((store) => getStores(store.postcode)));
-  console.log(JSON.stringify(allstore, null, 2));
+  console.log(JSON.stringify(allstore));
 }
 
 main();
