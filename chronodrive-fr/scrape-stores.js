@@ -3,7 +3,7 @@ const axios = require('axios');
 let config = {
   method: 'get',
   maxBodyLength: Infinity,
-  url: 'https://api.chronodrive.com/v1/sites',
+  url: 'https://api.chronodrive.com/v1/sites?size=60',
   headers: { 
     'accept': '*/*', 
     'accept-language': 'en-GB,en-US;q=0.9,en;q=0.8', 
@@ -34,7 +34,7 @@ axios.request(config)
     "postCode": store.location.zipCode,
     "city": store.location.city,
     "address":  store.location.address,
-    "state": null,
+    "state": store.location.region,
     "country": null,
     "shopId": null,
     "shopName":  null,
