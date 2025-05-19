@@ -12,10 +12,6 @@ const existing = [
     storelocation: "gahanna",
     postcode: "43230",
   },
-  {
-    storelocation: "mccutcheon-and-stelzer",
-    postcode: "43219",
-  },
 ];
 const stores = [];
 const allstore = [];
