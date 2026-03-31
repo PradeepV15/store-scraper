@@ -1,10 +1,6 @@
 const axios = require("axios");
 const existing = [
   {
-    storelocation: "hamilton-and-route-33",
-    postcode: "43123",
-  },
-  {
     storelocation: "polaris-giant",
     postcode: "43240",
   },
